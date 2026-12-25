@@ -1,3 +1,24 @@
+# Gauntlet board for SpecNext
+
+The arcade board of [our Gauntlet core](https://github.com/StalePixels/Gauntlet-for-SpecNext) for the ZX Spectrum Next. These versions fit the smaller FPGA of the Next and use its SRAM.
+
+This is a changed copy of **[Arcade-Gauntlet_MiSTer, by d18c7db](https://github.com/MiSTer-devel/Arcade-Gauntlet_MiSTer)**. For the original project, its documentation and its issues, go there.
+
+## What we changed
+
+The branch `specnext` is the original at commit [`2f17ec4`](https://github.com/MiSTer-devel/Arcade-Gauntlet_MiSTer/commit/2f17ec4) with these changes:
+
+- `rtl/gauntlet/main_board.vhd` is `MAIN.vhd` with another 68000, and with the RAM outside.
+- `rtl/gauntlet/sound_board.vhd` is `AUDIO.vhd` with the RAM outside, and with its own mixer.
+- `rtl/gauntlet/playfield_scroll.vhd` is `PFHS.vhd` with its small memory in LUTs.
+- `rtl/gauntlet/gauntlet_board.vhd` is `GAUNTLET.vhd` with our main and sound boards, and with the RAM of both CPUs outside.
+
+[See every changed line](https://github.com/StalePixels/gauntlet-board-for-SpecNext/compare/2f17ec4...specnext). The licences are those of the original.
+
+---
+
+The README of the original project follows.
+
 # Atari Gauntlet FPGA Arcade
 by Alex (https://github.com/d18c7db)..
 
